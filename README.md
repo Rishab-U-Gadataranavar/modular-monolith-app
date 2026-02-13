@@ -1,6 +1,11 @@
 # Production-Ready Modular Monolith Application
 
-A scalable, production-ready full-stack application built with modern technologies following industry best practices.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue.svg)](https://www.typescriptlang.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
+[![React](https://img.shields.io/badge/React-18+-61dafb.svg)](https://reactjs.org/)
+
+A scalable, production-ready full-stack application built with modern technologies following industry best practices. This project implements a **Modular Monolith** architecture pattern, designed to scale efficiently while maintaining code quality and developer productivity.
 
 ## 🏗️ Architecture
 
@@ -113,15 +118,39 @@ docker-compose -f .docker/docker-compose.yml up
 
 ## 📝 Contributing
 
-1. Create a feature branch
-2. Make your changes
-3. Write/update tests
-4. Submit a pull request
+We welcome contributions! Please see our [Contributing Guide](./CONTRIBUTING.md) for details.
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'feat: Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📋 Project Status
+
+- ✅ Project structure complete
+- ✅ Development environment configured
+- ✅ CI/CD pipelines ready
+- 🚧 Implementation in progress
+
+## 🔒 Security
+
+If you discover a security vulnerability, please send an email to the maintainers. Do not open a public issue.
 
 ## 📄 License
 
-MIT License
+This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
 
 ## 👥 Team
 
 This project follows industry-standard practices for team collaboration and scalability.
+
+## 🙏 Acknowledgments
+
+- Built with modern web technologies
+- Follows industry best practices
+- Designed for scalability and maintainability
+
+---
+
+**Made with ❤️ by the development team**
