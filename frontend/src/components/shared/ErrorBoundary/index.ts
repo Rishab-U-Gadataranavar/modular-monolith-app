@@ -1,0 +1,1 @@
+// ErrorBoundary export placeholder
